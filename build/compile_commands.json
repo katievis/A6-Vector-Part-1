@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/katie/A6-Vector-Part-1/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/dsac.dir/includes_CXX.rsp -g -std=gnu++23 -Wall -Wextra -Wpedantic -o CMakeFiles\\dsac.dir\\src\\main.cpp.obj -c C:\\Users\\katie\\A6-Vector-Part-1\\src\\main.cpp",
+  "file": "C:/Users/katie/A6-Vector-Part-1/src/main.cpp",
+  "output": "CMakeFiles/dsac.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A6-Vector-Part-1/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/my_test.dir/includes_CXX.rsp -g -std=gnu++23 -Wall -Wextra -Wpedantic -o CMakeFiles\\my_test.dir\\tests\\catch_main.cpp.obj -c C:\\Users\\katie\\A6-Vector-Part-1\\tests\\catch_main.cpp",
+  "file": "C:/Users/katie/A6-Vector-Part-1/tests/catch_main.cpp",
+  "output": "CMakeFiles/my_test.dir/tests/catch_main.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A6-Vector-Part-1/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/my_test.dir/includes_CXX.rsp -g -std=gnu++23 -Wall -Wextra -Wpedantic -o CMakeFiles\\my_test.dir\\tests\\test_vector.cpp.obj -c C:\\Users\\katie\\A6-Vector-Part-1\\tests\\test_vector.cpp",
+  "file": "C:/Users/katie/A6-Vector-Part-1/tests/test_vector.cpp",
+  "output": "CMakeFiles/my_test.dir/tests/test_vector.cpp.obj"
+}
+]

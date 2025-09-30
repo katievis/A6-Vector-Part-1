@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/katie/A6-Vector-Part-1/build/my_test-b12d07c_tests.cmake")
+  include("C:/Users/katie/A6-Vector-Part-1/build/my_test-b12d07c_tests.cmake")
+else()
+  add_test(my_test_NOT_BUILT-b12d07c my_test_NOT_BUILT-b12d07c)
+endif()

@@ -1,0 +1,5 @@
+C:/Users/katie/A6-Vector-Part-1/build/CMakeFiles/dsac.dir
+C:/Users/katie/A6-Vector-Part-1/build/CMakeFiles/my_test.dir
+C:/Users/katie/A6-Vector-Part-1/build/CMakeFiles/test.dir
+C:/Users/katie/A6-Vector-Part-1/build/CMakeFiles/edit_cache.dir
+C:/Users/katie/A6-Vector-Part-1/build/CMakeFiles/rebuild_cache.dir
